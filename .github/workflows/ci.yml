@@ -55,7 +55,7 @@ jobs:
           # any later step can read it (zizmor `artipacked`). Nothing in this
           # workflow pushes, so there is nothing to keep credentials for.
           persist-credentials: false
-      - uses: astral-sh/setup-uv@bec219d24cd3e171d82865faccec33120bb574f4 # v10.1.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           enable-cache: true
       - run: uv sync --frozen
@@ -87,7 +87,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: astral-sh/setup-uv@bec219d24cd3e171d82865faccec33120bb574f4 # v10.1.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           enable-cache: true
       - run: uv sync --frozen
@@ -110,7 +110,7 @@ jobs:
           # any later step can read it (zizmor `artipacked`). Nothing in this
           # workflow pushes, so there is nothing to keep credentials for.
           persist-credentials: false
-      - uses: astral-sh/setup-uv@bec219d24cd3e171d82865faccec33120bb574f4 # v10.1.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           enable-cache: true
       # `uv audit` audits the *lockfile*, so a vulnerable pin is caught
@@ -154,7 +154,7 @@ jobs:
           # any later step can read it (zizmor `artipacked`). Nothing in this
           # workflow pushes, so there is nothing to keep credentials for.
           persist-credentials: false
-      - uses: astral-sh/setup-uv@bec219d24cd3e171d82865faccec33120bb574f4 # v10.1.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           enable-cache: true
           python-version: ${{ matrix.python-version }}
@@ -197,7 +197,7 @@ jobs:
       #
       # Action version verified live 2026-09-15: codecov/codecov-action v7.1.0.
       - if: matrix.python-version == '3.13'
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           files: coverage.xml
           fail_ci_if_error: false
